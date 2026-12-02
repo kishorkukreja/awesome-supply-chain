@@ -63,6 +63,17 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Negotiation and quality-inspection templates
 - **Technologies**: Markdown guides, client-side JavaScript tools
 
+### weeple-logistics-api (peeyushx)
+
+**Description**: Free REST API (no key) for 251 logistics calculators, including CFT/CBM, volumetric and chargeable weight, truck freight and part-load cost, container loading, EOQ, safety stock and reorder point, Indian customs duty and GST, plus an Indian pincode lookup. The repository has the OpenAPI 3 spec, a Postman collection and curl, JavaScript, Python and Google Sheets examples; each calculator also has a browser version with its formula and a worked example.
+- **GitHub**: https://github.com/peeyushx/weeple-logistics-api
+- **Topics**:
+  - Freight and shipment volume / weight calculations
+  - Inventory formulas (EOQ, safety stock, reorder point)
+  - Indian customs duty, GST and pincodes
+- **Technologies**: REST / JSON, OpenAPI 3, CORS-enabled (works from the browser)
+- **Hosted**: https://www.weeple.in/tools/api
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
