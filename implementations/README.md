@@ -63,6 +63,19 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Negotiation and quality-inspection templates
 - **Technologies**: Markdown guides, client-side JavaScript tools
 
+
+### Strong Tower Open Freight & Compliance Suite (stjmelliott)
+
+**Description**: Open-source MIT-licensed motor carrier, LTL, and freight brokerage engineering suite including a zero-auth Model Context Protocol server (`com.strongtoweronline/freight-intelligence`, live remote endpoint `https://mcp.strongtoweronline.com/mcp`), ANSI ASC X12 204/990/214/210/997/322 EDI validator, July 2025 NMFC Docket 2025-1 13-tier LTL density classifier, and 49 CFR 376.12 Truth-in-Leasing owner-operator settlement auditor.
+
+**Repositories**:
+- [strong-tower-freight-mcp](https://github.com/stjmelliott/strong-tower-freight-mcp) (Remote Streamable HTTP + stdio MCP server)
+- [x12-freight-edi-validator](https://github.com/stjmelliott/x12-freight-edi-validator) (Node.js + Python X12 validator)
+- [ltl-nmfc-density-engine](https://github.com/stjmelliott/ltl-nmfc-density-engine) (18-tier & NMFC Docket 2025-1 classifier)
+- [owner-operator-settlement-engine](https://github.com/stjmelliott/owner-operator-settlement-engine) (49 CFR 376.12 settlement auditor)
+
+**Reference & Open REST API**: [Strong Tower Consulting](https://strongtoweronline.com/api)
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
