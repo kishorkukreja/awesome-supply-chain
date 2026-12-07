@@ -508,6 +508,14 @@ print(f'Total orders processed: {warehouse.orders_processed}')
   - Dimensional-weight, carton-fit, parcel/freight routing, and warehouse slotting benchmark pages
   - 1,000 exact-spec product records with 24 page types per SKU
 
+**2026 North America IFTA Fuel Tax Rates & 5-State Weight-Distance Dataset**:
+- **GitHub**: https://github.com/WooodHead/us-ifta-fuel-tax-rates-58-jurisdictions-2026-dataset
+- **Interactive Reference**: https://fleettax.windseed.app/
+- **Focus**:
+  - 2026 IFTA diesel, gasoline, CNG, and LNG tax rates across all 58 North American member jurisdictions (48 contiguous U.S. states + 10 Canadian provinces), including IN, VA, and KY surcharges
+  - Complete 29-bracket GVW rate schedules for the 5 separate U.S. weight-distance highway tax states outside IFTA (OR, NY HUT, KY KYU, NM WDT, CT HUT)
+  - MIT-licensed CSV/JSON datasets and a zero-dependency Python 3 CLI for quarterly IFTA return calculations, combined per-1,000-mile highway tax benchmarking, and interstate pre-tax diesel arbitrage
+
 ### GitHub Project Collections
 
 **Awesome Lists**:
