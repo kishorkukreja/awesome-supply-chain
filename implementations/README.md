@@ -63,6 +63,16 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Negotiation and quality-inspection templates
 - **Technologies**: Markdown guides, client-side JavaScript tools
 
+### customs-exchange-rates (AllRates-Today)
+
+**Description**: Node.js/TypeScript client for the official exchange rates customs authorities set for customs valuation, looked up by clearance country and declaration date, so the customs value behind duty and import VAT uses the rate the authority fixed rather than a market rate. Data comes from the AllRatesToday API (API key required; past declaration dates need a paid plan).
+- **GitHub**: https://github.com/AllRates-Today/customs-exchange-rates
+- **Topics**:
+  - Customs valuation and landed cost
+  - Duty and import VAT currency conversion
+  - Customs rate tables by clearance country (66 countries, 53 authorities)
+- **Technologies**: TypeScript, Node.js
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
