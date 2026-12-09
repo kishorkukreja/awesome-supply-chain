@@ -63,6 +63,36 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Negotiation and quality-inspection templates
 - **Technologies**: Markdown guides, client-side JavaScript tools
 
+### freight-inbox-agent (qadir0108)
+
+**Description**: Turns free-text freight booking emails into validated, priced bookings: n8n workflow plus a FastAPI service with an offline rules extractor, an optional Claude structured-output extractor, a rate card and a human-review lane in Slack
+- **GitHub**: https://github.com/qadir0108/freight-inbox-agent
+- **Topics**:
+  - Email-to-booking extraction and validation
+  - Rate-card quoting
+  - Human review for dangerous goods and incomplete requests
+- **Technologies**: Python (FastAPI), n8n, Docker Compose, Claude API (optional)
+
+### freight-ops-autopilot (qadir0108)
+
+**Description**: n8n workflows with Claude for a freight operations inbox on Azure: six intent lanes, human approval gates and an audit trail
+- **GitHub**: https://github.com/qadir0108/freight-ops-autopilot
+- **Topics**:
+  - Freight operations email triage
+  - Human-in-the-loop approvals
+  - Audit logging
+- **Technologies**: n8n, Claude API, Azure
+
+### mcp-transport-management-system (qadir0108)
+
+**Description**: Example MCP server for a transport management system (TMS): read-only shipment tools, company scoping, an audit log and a write tool that is off unless enabled, run over stdio against fictional data
+- **GitHub**: https://github.com/qadir0108/mcp-transport-management-system
+- **Topics**:
+  - Model Context Protocol server design
+  - Shipment tracking tools for AI assistants
+  - Audit logging and write gating
+- **Technologies**: TypeScript, MCP SDK, Node.js, npm package `mcp-transport-management-system`
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
