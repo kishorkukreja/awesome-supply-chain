@@ -63,6 +63,17 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Negotiation and quality-inspection templates
 - **Technologies**: Markdown guides, client-side JavaScript tools
 
+### ldm-calculator (ultratechai)
+
+**Description**: Loading meter (LDM) calculator for road freight. Converts EUR, industrial or custom-size pallets into loading meters (length × width ÷ 2.4 m, divided by stack height), shows trailer, truck or container floor fill and checks total weight against the payload. Runs fully in the browser, nothing is uploaded. UI in English, Russian and Azerbaijani.
+- **GitHub**: https://github.com/ultratechai/ldm-calculator
+- **Topics**:
+  - Road freight / FTL & LTL load planning
+  - Pallet loading meters (LDM)
+  - Trailer and container utilisation
+- **Technologies**: HTML, vanilla JavaScript (single file, MIT)
+- **Hosted**: https://ultratechai.github.io/ldm-calculator/
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
