@@ -63,6 +63,17 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Negotiation and quality-inspection templates
 - **Technologies**: Markdown guides, client-side JavaScript tools
 
+### eu-ppwr-art24-empty-space-audit (bittee)
+
+**Description**: Audits e-commerce parcel batches against Regulation (EU) 2025/40 PPWR Article 24's <=50% empty-space cap, combining an exact-integer offline CI compliance check (`2 * raw_mm3 >= box_mm3`, zero dependencies) with deterministic 3D cartonization and optimal K-box fleet sizing over the hosted PackOpt MCP endpoint. Not legal advice.
+- **GitHub**: https://github.com/bittee/eu-ppwr-art24-empty-space-audit
+- **Topics**:
+  - EU PPWR Art. 24 empty-space compliance (<=50% void ratio)
+  - 3D bin packing & cartonization fleet sizing
+  - Parcel DIM-weight & shipping cost reduction
+- **Technologies**: Python 3.9+ (stdlib, zero dependencies), JSON-RPC 2.0 MCP
+- **Hosted**: https://packopt.xyz/calculators/eu-ppwr
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
