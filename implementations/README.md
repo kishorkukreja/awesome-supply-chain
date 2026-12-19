@@ -63,6 +63,18 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Negotiation and quality-inspection templates
 - **Technologies**: Markdown guides, client-side JavaScript tools
 
+### logistics-reference-data (Omarwarsame20)
+
+**Description**: Sourced reference data for freight and trade as CSV and JSON: inside and outside sizes, door openings and weights of 12 container types, EPAL pallet specs, chargeable weight factors for air, express, sea LCL and rail, and the Incoterms® 2020 rules at a glance with who pays each of 13 shipment steps. Every figure links to its source, and published figures that do not add up are flagged.
+- **GitHub**: https://github.com/Omarwarsame20/logistics-reference-data
+- **Topics**:
+  - Container and pallet load planning
+  - Chargeable weight (air, express, LCL, rail)
+  - Incoterms® 2020 cost and risk split
+  - Commercial invoice and packing list templates
+- **Technologies**: CSV, JSON (CC BY 4.0)
+- **Hosted**: https://qorenthera.com (browser tools built on the same figures)
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
