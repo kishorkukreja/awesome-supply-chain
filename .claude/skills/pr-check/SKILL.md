@@ -31,15 +31,15 @@ From an up-to-date checkout of `main`:
 python3 .claude/skills/pr-check/scripts/pr_facts.py 38
 ```
 
-It prints JSON: the commit being checked, the changed files, the lowest impact rating allowed with the
+It prints JSON: the commit being checked, every changed file with its diff, the lowest impact rating allowed with the
 reasons, the links added, and Greptile's state for that commit. If it fails, stop and report the error.
 
 ## 2. merge-risk
 
 Load the `merge-risk` skill, which lives in the maintainer's factory-OS repository. If you cannot load
-it, stop and say so. Do not write a rating from memory. Read the whole diff
-(`gh api repos/kishorkukreja/awesome-supply-chain/pulls/38/files`) and rate its five criteria, with
-these meanings for this repository in place of any project-specific section in the skill:
+it, stop and say so. Do not write a rating from memory. Read the `patch` of every file in the script's
+output, then rate the five criteria, with these meanings for this repository in place of any
+project-specific section in the skill:
 
 | Criterion | Here |
 |---|---|

@@ -130,7 +130,7 @@ def main():
     if len(files) != pr["changed_files"]:
         sys.exit(f"read {len(files)} of {pr['changed_files']} changed files; check this one by hand")
     level, reasons = impact_floor(files)
-    print(json.dumps({
+    facts = {
         "number": pr["number"],
         "title": pr["title"],
         "author": pr["user"]["login"],
@@ -139,7 +139,7 @@ def main():
         "draft": pr["draft"],
         "mergeable_state": pr["mergeable_state"],
         "head_sha": head,
-        "files": [{k: f[k] for k in ("filename", "status", "additions", "deletions")} for f in files],
+        "files": [{k: f[k] for k in ("filename", "status", "additions", "deletions", "patch") if k in f} for f in files],
         "impact_floor": level,
         "impact_reasons": reasons,
         "links_added": added_links(files),
@@ -149,7 +149,11 @@ def main():
             gh_all(f"{pull}/comments"),
             gh_all(f"{base}/issues/{pr['number']}/comments"),
         ),
-    }, indent=2))
+    }
+    # The requests above are separate, so a push between them would mix two commits.
+    if gh(pull)["head"]["sha"] != head:
+        sys.exit("the pull request changed while it was being read; run this again")
+    print(json.dumps(facts, indent=2))
 
 
 if __name__ == "__main__":

@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
 """Run with: python3 .claude/skills/pr-check/scripts/test_pr_facts.py"""
+import contextlib
+import io
+import json
 import unittest
+from unittest import mock
 
+import pr_facts
 from pr_facts import added_links, greptile_facts, impact_floor
 
 HEAD = "a" * 40
@@ -88,6 +93,34 @@ class Links(unittest.TestCase):
     def test_only_added_links_once_each(self):
         patch = " https://old.example\n-https://gone.example\n+- **GitHub**: https://a.example/x.\n+[b](https://b.example) https://a.example/x"
         self.assertEqual(added_links([changed("README.md", patch=patch)]), ["https://a.example/x", "https://b.example"])
+
+
+class Main(unittest.TestCase):
+    def run_main(self, last_head):
+        heads = iter([HEAD, last_head])
+
+        def fake_gh(path):
+            if "/files" in path:
+                return [changed("README.md", additions=1, deletions=0)]
+            if "/check-runs" in path:
+                return {"check_runs": []}
+            if "/comments" in path:
+                return []
+            return {"number": 5, "title": "t", "user": {"login": "u"}, "author_association": "NONE", "state": "open",
+                    "draft": False, "mergeable_state": "clean", "changed_files": 1, "head": {"sha": next(heads)}}
+
+        out = io.StringIO()
+        with mock.patch.object(pr_facts, "gh", fake_gh), mock.patch("sys.argv", ["pr_facts.py", "5"]), \
+                contextlib.redirect_stdout(out):
+            pr_facts.main()
+        return json.loads(out.getvalue())
+
+    def test_report_includes_every_diff(self):
+        self.assertEqual(self.run_main(HEAD)["files"][0]["patch"], "+x")
+
+    def test_a_push_during_the_read_stops_the_report(self):
+        with self.assertRaises(SystemExit):
+            self.run_main(OLD)
 
 
 if __name__ == "__main__":
