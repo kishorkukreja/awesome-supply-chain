@@ -167,7 +167,7 @@ Curated list of open-source implementations:
 
 ## Contributing
 
-We welcome contributions! Please follow these guidelines:
+We welcome contributions! Read [VISION.md](./VISION.md) first: it says what belongs in this list and what does not. Then follow these guidelines:
 
 1. **Adding Papers**: Include title, authors, publication venue, year, and DOI/link
 2. **Adding Implementations**: Provide repository link, description, and key features
