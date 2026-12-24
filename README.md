@@ -8,6 +8,7 @@ A comprehensive collection of research papers, implementations, libraries, and r
 
 - [Overview](#overview)
 - [AI Skills Plugin](#ai-skills-plugin)
+- [Grok Bots](#grok-bots)
 - [Industry Verticals](#industry-verticals)
 - [General Research](#general-research)
 - [Libraries & Tools](#libraries--tools)
@@ -61,6 +62,18 @@ Claude Code users can also install the complete plugin:
 Use [`supply-chain-decision-to-delegation`](./skills/supply-chain-decision-to-delegation/) to turn a messy operational pain point into a scoped decision, test AI readiness, choose a human/AI delegation model, and produce a consulting-ready brief. The skill is allowed to conclude that ownership, process, or data must be fixed before AI.
 
 Read the companion article: [The 6:12 a.m. supply-chain problem](./general-research/ai-agents/the-6-12-am-supply-chain-problem.md).
+
+## Grok Bots
+
+Grok Bots and multi-bot teams for freight, trade, and supply chain monitoring.
+
+### Bots
+
+- **[Freight & News Scout](https://x.ai/bot/SDnedIu7wsjcNo4YL5Vii)**: Decision-ready weekly freight and trade disruption brief (3–5 verified high-signal items on ocean, air, ports, canals, and tariff/trade shifts, scored for lane, cost, and time impact from public sources).
+
+### Teams
+
+- **Supply Chain Market & Freight Intel Desk**: A 4-bot weekly freight intelligence team rolling out as a free 4-week series — [Freight & News Scout](https://x.ai/bot/SDnedIu7wsjcNo4YL5Vii) (live), X & Social Radar (coming soon), Weekly Exec Brief Writer (coming soon), and Desk Lead (coming soon).
 
 ## Industry Verticals
 
