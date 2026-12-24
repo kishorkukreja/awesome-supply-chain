@@ -14,7 +14,7 @@ A short list of useful entries is worth more than a long list nobody trusts. An 
 
 | Type | Where it goes | What it needs |
 | --- | --- | --- |
-| **Agent skill** | `skills/` | One supply chain problem, `SKILL.md` with YAML frontmatter, and working code or a clear method. It does not repeat an existing skill. |
+| **Agent skill** | `skills/` | One supply chain problem, `SKILL.md` with YAML frontmatter, and working Python code, or a clear method when the skill does not need code. It does not repeat an existing skill. |
 | **Open-source tool or implementation** | `implementations/` | A public repository with a license, a README that explains how to run it, and code that does what the entry says. |
 | **Dataset or benchmark** | `implementations/`, under Public Datasets and Benchmarks | Free to download, with a license, its sources and the date it was collected. |
 | **Library** | `libraries/` | Installation instructions and a supply chain use case. |
