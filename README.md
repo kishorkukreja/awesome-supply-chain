@@ -167,7 +167,7 @@ Curated list of open-source implementations:
 
 ## Contributing
 
-We welcome contributions! Please follow these guidelines:
+We welcome contributions! Read [VISION.md](./VISION.md) first: it says what belongs in this list and what does not. Then follow these guidelines:
 
 1. **Adding Papers**: Include title, authors, publication venue, year, and DOI/link
 2. **Adding Implementations**: Provide repository link, description, and key features
@@ -180,7 +180,7 @@ We welcome contributions! Please follow these guidelines:
 The `skills/` directory contains 133 AI agent skills for supply chain problems. To contribute:
 
 1. Follow the existing skill structure (YAML frontmatter + markdown content)
-2. Include working Python code examples
+2. Include working Python code examples, or a clear method when the skill does not need code
 3. Add relevant algorithms and frameworks
 4. Reference industry best practices
 5. See [skills/README.md](./skills/README.md) for detailed guidelines
