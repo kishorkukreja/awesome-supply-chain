@@ -5,7 +5,7 @@ How open issues are sorted. A triage run happens once a day, and whenever the ma
 ## What a run does
 
 1. List the open issues, leaving out pull requests. GitHub's issues API returns both.
-2. Pick the issues that need work: no triage label yet, or new activity since the last run.
+2. Pick the issues that need work: no triage label yet, new activity since the last run, `triage: ready` with no pull request yet, or `triage: needs decision` where the maintainer or the vision document has since decided.
 3. Read the issue and all its comments, then check its claims. Reproduce a bug, open the link for a suggested resource, and search the list and the other issues and pull requests for duplicates.
 4. Give the issue one type label and one triage label from the tables below.
 5. Open a pull request if the issue is `triage: ready`, within the limits below.
