@@ -70,10 +70,11 @@ Grok Bots and multi-bot teams for freight, trade, and supply chain monitoring.
 ### Bots
 
 - **[Freight & News Scout](https://x.ai/bot/SDnedIu7wsjcNo4YL5Vii)**: Decision-ready weekly freight and trade disruption brief (3–5 verified high-signal items on ocean, air, ports, canals, and tariff/trade shifts, scored for lane, cost, and time impact from public sources).
+- **[X & Social Radar](https://x.ai/bot/FUe6nFR9v54dfQGDjp--4)**: Weekly decision-ready supply chain and AI brief (3–5 items max) from public X, 8 trade-press RSS feeds, and 3 YouTube RSS channels, with a 0–4 Feed Diversity Score and zero-setup public sources.
 
 ### Teams
 
-- **Supply Chain Market & Freight Intel Desk**: A 4-bot weekly freight intelligence team rolling out as a free 4-week series — [Freight & News Scout](https://x.ai/bot/SDnedIu7wsjcNo4YL5Vii) (live), X & Social Radar (coming soon), Weekly Exec Brief Writer (coming soon), and Desk Lead (coming soon).
+- **Supply Chain Market & Freight Intel Desk**: A 4-bot weekly freight intelligence team rolling out as a free 4-week series — [Freight & News Scout](https://x.ai/bot/SDnedIu7wsjcNo4YL5Vii) (live), [X & Social Radar](https://x.ai/bot/FUe6nFR9v54dfQGDjp--4) (live), Weekly Exec Brief Writer (coming soon), and Desk Lead (coming soon).
 
 ## Industry Verticals
 
