@@ -65,8 +65,11 @@ def severity(body):
     return match.group(1) if match else "unlabelled"
 
 
-def greptile_facts(head_sha, checks, review_comments, issue_comments):
-    """Greptile's results, taken only from what its own GitHub App wrote."""
+def greptile_facts(checks, review_comments):
+    """Greptile's results, taken only from what its own GitHub App wrote.
+
+    Its confidence score is left out: Greptile writes it into the description, which the author can edit.
+    """
     runs = [c for c in checks if c["app"]["slug"] == GREPTILE_APP]
     if not runs:
         state = "not_reviewed"
@@ -90,15 +93,7 @@ def greptile_facts(head_sha, checks, review_comments, issue_comments):
             "raised_on": c["original_commit_id"][:7],
             "url": c["html_url"],
         })
-
-    score = None
-    own = [c for c in issue_comments if c["user"]["login"] == GREPTILE_USER]
-    for c in sorted(own, key=lambda c: c["updated_at"]):
-        match = re.search(r"Confidence Score:\s*(\d)/5", c["body"])
-        if match:
-            # A score from an earlier commit says nothing about this one.
-            score = f"{match.group(1)}/5" if head_sha in c["body"] else None
-    return {"state": state, "score": score, "findings": findings}
+    return {"state": state, "findings": findings}
 
 
 def gh(path):
@@ -144,10 +139,8 @@ def main():
         "impact_reasons": reasons,
         "links_added": added_links(files),
         "greptile": greptile_facts(
-            head,
             gh_all(f"{base}/commits/{head}/check-runs", "check_runs"),
             gh_all(f"{pull}/comments"),
-            gh_all(f"{base}/issues/{pr['number']}/comments"),
         ),
     }
     # The requests above are separate, so a push between them would mix two commits.

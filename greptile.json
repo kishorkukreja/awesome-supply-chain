@@ -1,6 +1,0 @@
-{
-  "autoReview": ["open", "push"],
-  "shouldUpdateDescription": false,
-  "includeConfidenceScore": true,
-  "statusCheck": true
-}
