@@ -16,6 +16,17 @@ Curated collection of open-source implementations, GitHub repositories, and prac
 
 ## General Supply Chain
 
+### DOT Verdict (StoicEnso)
+
+**Description**: Read-only compliance verification API and remote MCP server for U.S. freight and maritime supply chains: FMCSA USDOT/MC motor carrier and broker authority, BMC-91X/BMC-84 insurance and bond status, 24-month out-of-service rates, chameleon shared-phone checks, U.S. DOL OSHA 29 CFR citations, and U.S. Coast Guard PSIX vessel Certificates of Documentation, citing official `.gov` source links.
+- **GitHub**: https://github.com/StoicEnso/dotverdict-mcp
+- **Topics**:
+  - FMCSA motor carrier and freight broker vetting
+  - OSHA workplace citation compliance
+  - USCG vessel documentation verification
+- **Technologies**: REST API (OpenAPI 3.1), Streamable HTTP Remote MCP (`2025-03-26`), CC-BY-4.0 state OOS dataset
+- **Hosted**: https://dotverdict.com/docs
+
 ### fmc-541-check (maximusrufus)
 
 **Description**: Screens US ocean detention & demurrage invoices against 46 CFR part 541 — the 20 required invoice elements (541.6), the 30-day issuance clock (541.7), NVOCC re-billing — with every rule quoted verbatim from the eCFR with retrieval dates; drafts 46 CFR 541.8 mitigation requests. Runs in the browser (nothing uploaded) or from the CLI; optional local OCR for scanned invoices. Not legal advice.
