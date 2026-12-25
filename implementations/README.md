@@ -63,6 +63,17 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Negotiation and quality-inspection templates
 - **Technologies**: Markdown guides, client-side JavaScript tools
 
+### cross-border-tariff-rules-2026 (folkkey)
+
+**Description**: Machine-readable 2026–2027 cross-border customs & de minimis JSON rulesets (US Section 321 suspension & MPF, EU €3 flat duty per HS subheading + €2/€0.50 UHF IOSS, UK £135, Canada CIRO/USMCA, Australia LVIG, Japan 60% rule) with zero-dependency Python 3 China+1 origin comparison & CSV pre-audit CLIs. MIT-licensed; non-binding planning estimates.
+- **GitHub**: https://github.com/folkkey/cross-border-tariff-rules-2026
+- **Topics**:
+  - Cross-border customs tariffs & de minimis rules (US, EU27, UK, CA, AU, JP)
+  - China+1 supplier origin landed-cost comparison (CN, VN, IN, MX, KR, BD)
+  - E-commerce SKU catalog CSV compliance pre-audits
+- **Technologies**: JSON open datasets, Python 3 (stdlib only), CSV templates
+- **Docs**: https://folkkey.github.io/cross-border-tariff-rules-2026/
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
