@@ -63,6 +63,19 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Negotiation and quality-inspection templates
 - **Technologies**: Markdown guides, client-side JavaScript tools
 
+### China USCC & HS Importer Verification Kit (ChinaBrandPath)
+
+**Description**: Open-source GB 32100-2015 18-digit China Unified Social Credit Code (USCC) checksum validator (Python & ESM JavaScript), 5,613-entry WCO HS6 tariff nomenclature lookup, ISO 2859-1 AQL sampling planner, and 1,190-brand Chinese export manufacturer-vs-OEM USCC benchmark datasets.
+- **GitHub**: https://github.com/yinghang815-create/china-uscc-hs-importer-kit
+- **Open Data**: https://github.com/yinghang815-create/china-import-ops-open-data
+- **Topics**:
+  - Chinese supplier USCC verification & entity classification
+  - DDP / CIF / FOB landed-cost modeling & LCL hidden-fee auditing
+  - Pre-shipment ISO 2859-1 AQL quality inspection planning
+- **Technologies**: Python, TypeScript, ESM JavaScript, Model Context Protocol (MCP)
+- **Hosted**: https://tools.chinabrandpath.com/
+- **Benchmark**: https://chinabrandpath.com/guides/chinese-export-brands-direct-manufacturer-vs-oem-uscc-benchmark/
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
