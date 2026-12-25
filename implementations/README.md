@@ -63,6 +63,18 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Negotiation and quality-inspection templates
 - **Technologies**: Markdown guides, client-side JavaScript tools
 
+### US-China 2026 HTS Tariff Stacking Dataset & CLI (SinoScout)
+
+**Description**: MIT-licensed 60-SKU December 2026 US-China import tariff stacking dataset (CSV/JSON) and zero-dependency Node.js CLI covering Column 1 MFN, Section 301 Lists, heading 9903.05.31 (+12.5%), Note 52 exemptions (9903.05.86 / 9903.05.90), and Section 232 Annex I-B (9903.82.09).
+- **GitHub**: https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset
+- **Topics**:
+  - USITC HTS Rev 22 additive tariff stacking
+  - Section 301 forced-labor surcharge (`9903.05.31`) & exemptions
+  - Section 232 steel/aluminum derivative non-stacking (`9903.82.09` / `9903.05.90`)
+  - 1688.com factory cluster & landed cost benchmarks
+- **Technologies**: JSON, CSV, Node.js (zero dependencies), client-side HTML/JS
+- **Hosted**: https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
