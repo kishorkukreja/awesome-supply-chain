@@ -8,6 +8,7 @@ A comprehensive collection of research papers, implementations, libraries, and r
 
 - [Overview](#overview)
 - [AI Skills Plugin](#ai-skills-plugin)
+- [Grok Bots](#grok-bots)
 - [Industry Verticals](#industry-verticals)
 - [General Research](#general-research)
 - [Libraries & Tools](#libraries--tools)
@@ -62,6 +63,19 @@ Use [`supply-chain-decision-to-delegation`](./skills/supply-chain-decision-to-de
 
 Read the companion article: [The 6:12 a.m. supply-chain problem](./general-research/ai-agents/the-6-12-am-supply-chain-problem.md).
 
+## Grok Bots
+
+Grok Bots and multi-bot teams for freight, trade, and supply chain monitoring.
+
+### Bots
+
+- **[Freight & News Scout](https://x.ai/bot/SDnedIu7wsjcNo4YL5Vii)**: Decision-ready weekly freight and trade disruption brief (3–5 verified high-signal items on ocean, air, ports, canals, and tariff/trade shifts, scored for lane, cost, and time impact from public sources).
+- **[X & Social Radar](https://x.ai/bot/FUe6nFR9v54dfQGDjp--4)**: Weekly decision-ready supply chain and AI brief (3–5 items max) from public X, 8 trade-press RSS feeds, and 3 YouTube RSS channels, with a 0–4 Feed Diversity Score and zero-setup public sources.
+
+### Teams
+
+- **Supply Chain Market & Freight Intel Desk**: A 4-bot weekly freight intelligence team rolling out as a free 4-week series — [Freight & News Scout](https://x.ai/bot/SDnedIu7wsjcNo4YL5Vii) (live), [X & Social Radar](https://x.ai/bot/FUe6nFR9v54dfQGDjp--4) (live), Weekly Exec Brief Writer (coming soon), and Desk Lead (coming soon).
+
 ## Industry Verticals
 
 ### [Consumer Packaged Goods (CPG)](./verticals/cpg/)
@@ -87,6 +101,7 @@ Tourism and hospitality supply chain management including hotel operations, tour
 
 ### [Cross-Industry](./verticals/cross-industry/)
 Research and solutions applicable across multiple industries, including general supply chain principles and emerging technologies.
+- **[Level Open Finance & Supply Chain Accounting Skills](https://github.com/levelcfo/open-finance-skills)** - Open agent skills for ASC 330 FIFO landed-cost capitalization, 3PL/FBA shrinkage reconciliation, supplier advance cutoffs, and CPG/retail benchmarks ([Benchmarks](https://levelcfo.com/benchmarks/ecommerce/)).
 
 ## General Research
 
@@ -153,7 +168,7 @@ Curated list of open-source implementations:
 
 ## Contributing
 
-We welcome contributions! Please follow these guidelines:
+We welcome contributions! Read [VISION.md](./VISION.md) first: it says what belongs in this list and what does not. Then follow these guidelines:
 
 1. **Adding Papers**: Include title, authors, publication venue, year, and DOI/link
 2. **Adding Implementations**: Provide repository link, description, and key features
@@ -166,7 +181,7 @@ We welcome contributions! Please follow these guidelines:
 The `skills/` directory contains 133 AI agent skills for supply chain problems. To contribute:
 
 1. Follow the existing skill structure (YAML frontmatter + markdown content)
-2. Include working Python code examples
+2. Include working Python code examples, or a clear method when the skill does not need code
 3. Add relevant algorithms and frameworks
 4. Reference industry best practices
 5. See [skills/README.md](./skills/README.md) for detailed guidelines

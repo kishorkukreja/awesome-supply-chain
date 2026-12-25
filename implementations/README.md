@@ -516,6 +516,13 @@ print(f'Total orders processed: {warehouse.orders_processed}')
   - 10,000+ U.S. warehouse, distribution and cold-storage facility profiles organized by state and city
   - Public records compiled with source, retrieval date and geography (regulatory history, flood and wildfire context, NOAA climate normals, FEMA disaster declarations, road/rail/port/airport access)
   - Missing data shown as unknown rather than as absent risk; useful for facility location, 3PL due diligence and network resilience research
+**EDGAR Supply Chain**:
+- **GitHub**: https://github.com/GerritPro/edgar-supply-chain
+- **Data**: https://github.com/GerritPro/edgar-supply-chain/tree/main/data
+- **Focus**:
+  - Major customers that 3,049 US-listed companies disclose in their latest 10-K, 20-F or 40-F (the ASC 280 10% customer rule), with the share of revenue and a link to the filing
+  - 1,767 customer and supplier concentration rows plus a 322-edge supplier-customer graph between listed companies (CSV and JSON, CC BY 4.0)
+  - MIT-licensed Python extractor that reads XBRL tags, tables and filing text from SEC EDGAR
 
 ### GitHub Project Collections
 
