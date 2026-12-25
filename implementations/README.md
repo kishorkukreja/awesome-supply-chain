@@ -16,6 +16,17 @@ Curated collection of open-source implementations, GitHub repositories, and prac
 
 ## General Supply Chain
 
+### eu-ci-bess-grid-reference (Linker-Technology-GmbH)
+
+**Description**: Open technical reference datasets and read-only lookups for European commercial battery storage logistics and grid compliance — covering EU CN 2026 lithium-ion battery tariff codes, ADR Class 9 UN 3480/3481 hazardous transport rules, and DACH/DK interconnection standards (VDE-AR-N 4105/4110).
+- **GitHub**: https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference
+- **Topics**:
+  - EU CN 2026 lithium battery customs & tariff classification
+  - ADR Class 9 UN 3480/3481 hazardous cargo rules
+  - European C&I grid interconnection compliance (DE/AT/CH/DK)
+- **Technologies**: OpenAPI 3.0.3, JSON datasets, Cloudflare Workers
+- **Hosted**: https://eu-bess-grid-mcp.srchesterjohn.workers.dev/docs
+
 ### fmc-541-check (maximusrufus)
 
 **Description**: Screens US ocean detention & demurrage invoices against 46 CFR part 541 — the 20 required invoice elements (541.6), the 30-day issuance clock (541.7), NVOCC re-billing — with every rule quoted verbatim from the eCFR with retrieval dates; drafts 46 CFR 541.8 mitigation requests. Runs in the browser (nothing uploaded) or from the CLI; optional local OCR for scanned invoices. Not legal advice.
