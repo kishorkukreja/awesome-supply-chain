@@ -536,6 +536,7 @@ print(f'Total orders processed: {warehouse.orders_processed}')
   - 10,000+ U.S. warehouse, distribution and cold-storage facility profiles organized by state and city
   - Public records compiled with source, retrieval date and geography (regulatory history, flood and wildfire context, NOAA climate normals, FEMA disaster declarations, road/rail/port/airport access)
   - Missing data shown as unknown rather than as absent risk; useful for facility location, 3PL due diligence and network resilience research
+
 **EDGAR Supply Chain**:
 - **GitHub**: https://github.com/GerritPro/edgar-supply-chain
 - **Data**: https://github.com/GerritPro/edgar-supply-chain/tree/main/data
@@ -543,6 +544,14 @@ print(f'Total orders processed: {warehouse.orders_processed}')
   - Major customers that 3,049 US-listed companies disclose in their latest 10-K, 20-F or 40-F (the ASC 280 10% customer rule), with the share of revenue and a link to the filing
   - 1,767 customer and supplier concentration rows plus a 322-edge supplier-customer graph between listed companies (CSV and JSON, CC BY 4.0)
   - MIT-licensed Python extractor that reads XBRL tags, tables and filing text from SEC EDGAR
+
+**2026 North America IFTA Fuel Tax Rates & 5-State Weight-Distance Dataset**:
+- **GitHub**: https://github.com/WooodHead/us-ifta-fuel-tax-rates-58-jurisdictions-2026-dataset
+- **Interactive Reference**: https://fleettax.windseed.app/
+- **Focus**:
+  - 2026 IFTA diesel, gasoline, CNG, and LNG tax rates across all 58 North American member jurisdictions (48 contiguous U.S. states + 10 Canadian provinces), including IN, VA, and KY surcharges
+  - Complete 29-bracket GVW rate schedules for the 5 separate U.S. weight-distance highway tax states outside IFTA (OR, NY HUT, KY KYU, NM WDT, CT HUT)
+  - MIT-licensed CSV/JSON datasets and a zero-dependency Python 3 CLI for quarterly IFTA return calculations, combined per-1,000-mile highway tax benchmarking, and interstate pre-tax diesel arbitrage
 
 ### GitHub Project Collections
 
