@@ -91,13 +91,6 @@ Transportation and logistics are the backbone of supply chain management, encomp
   - Supply chain integration
   - Technology adoption strategies
 
-#### IoT-Based Logistics Model (RETRACTED)
-
-**Title**: Supply Chain and Logistics Optimization Management for International Trading Enterprises Using IoT-Based Economic Logistics Model
-- **Journal**: Operations Management Research (2022, Retracted)
-- **Link**: https://link.springer.com/article/10.1007/s12063-022-00254-y
-- **Note**: Article was retracted - included for completeness
-
 ## Key Topics
 
 ### 1. Route Optimization
