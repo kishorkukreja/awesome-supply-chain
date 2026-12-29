@@ -544,6 +544,17 @@ print(f'Total orders processed: {warehouse.orders_processed}')
   - 1,767 customer and supplier concentration rows plus a 322-edge supplier-customer graph between listed companies (CSV and JSON, CC BY 4.0)
   - MIT-licensed Python extractor that reads XBRL tags, tables and filing text from SEC EDGAR
 
+**US Trucking Carrier Census and Crashes by State (FMCSA aggregates)**:
+- **Dataset**: https://www.kaggle.com/datasets/buildtm/us-trucking-carrier-census-and-crashes-by-state
+- **Source**: FMCSA Motor Carrier Census (data.transportation.gov dataset az4n-8mr2) and FMCSA Crash File (dataset aayw-vxb3)
+- **Collected**: snapshot of 2026-12-19, monthly series January 2015 to November 2026
+- **License**: CC0 1.0 (the source files are US federal government works)
+- **Focus**:
+  - New USDOT numbers per month and state, by operation type (interstate, intrastate hazmat, intrastate non-hazmat) and fleet size band
+  - Census of about 4.45 million US-addressed carriers by state, status, operation type and fleet size
+  - Truck and bus crashes, fatalities, injuries and tow-aways per month and state
+  - Aggregates only: no carrier names, addresses, phone numbers or USDOT numbers; useful for carrier market sizing, capacity and safety research
+
 ### GitHub Project Collections
 
 **Awesome Lists**:
