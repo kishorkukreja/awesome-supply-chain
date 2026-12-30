@@ -93,6 +93,16 @@ Curated collection of open-source implementations, GitHub repositories, and prac
 - **Technologies**: TypeScript, MCP (stdio), npm (`plushsource-mcp`)
 - **Hosted**: https://plushsource.com
 
+### ldm-calculator (ultratechai)
+
+**Description**: Loading meter (LDM) calculator for road freight. Converts EUR, industrial or custom-size pallets into loading meters (length × width ÷ 2.4 m, divided by stack height), shows trailer, truck or container floor fill and checks total weight against the payload. Runs fully in the browser, nothing is uploaded. UI in English, Russian and Azerbaijani.
+- **GitHub**: https://github.com/ultratechai/ldm-calculator
+- **Topics**:
+  - Road freight / FTL & LTL load planning
+  - Pallet loading meters (LDM)
+  - Trailer and container utilisation
+- **Technologies**: HTML, vanilla JavaScript (single file, MIT)
+- **Hosted**: https://ultratechai.github.io/ldm-calculator/
 ### Karvon (Khan-ipak)
 
 **Description**: Open-source terminal operating system for land freight terminals: dry ports, border truck terminals, TIR parks and cross-dock warehouses. Alpha (v0.6). Models a truck visit from gate-in to gate-out: yard slots, truck-to-truck transfer and warehouse operations, stock per cargo owner, customs clearance, weighbridge readings over RS-232/TCP and billing; a truck can't leave until its work is done, cleared and paid. CMR consignment notes and invoices as PDF, roles with an audit log, reports (throughput, dwell time, revenue), REST API. UI in English, Russian, Uzbek and Turkish. MIT.
