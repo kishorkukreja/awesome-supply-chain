@@ -93,6 +93,17 @@ Curated collection of open-source implementations, GitHub repositories, and prac
 - **Technologies**: TypeScript, MCP (stdio), npm (`plushsource-mcp`)
 - **Hosted**: https://plushsource.com
 
+### RFQ acceptance checks (ogt-redknie)
+
+**Description**: Six offline checks for testing purchasing and manufacturing software with fictional orders.
+- **GitHub**: https://github.com/ogt-redknie/rfq-acceptance-checks
+- **Topics**:
+  - Minimum order quantities, carton rounding and reel costs
+  - Kit availability, shift capacity and flow unit conversions
+  - Line-level approval changes
+- **Technologies**: Python 3.10+, unittest, decimal
+- **Hosted**: [Supplier test sheets and expected results](https://www.lumordia.com/industries/#acceptance-tests)
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
