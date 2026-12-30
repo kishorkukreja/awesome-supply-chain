@@ -16,6 +16,18 @@ Curated collection of open-source implementations, GitHub repositories, and prac
 
 ## General Supply Chain
 
+### aql-25-sampling-calculator (sxdhit)
+
+**Description**: Zero-dependency ISO 2859-1 (ANSI/ASQ Z1.4) single sampling plan calculator for normal pre-shipment inspection across General Inspection Levels I, II, and III and AQL 0.65–6.5, including exact Table 2-A arrow resolution and 100% inspection caps for small lots. Runs client-side in the browser or via JS/TS and Python.
+- **GitHub**: https://github.com/sxdhit/aql-25-sampling-calculator
+- **Topics**:
+  - Quality control & pre-shipment inspection (PSI)
+  - ISO 2859-1 / ANSI ASQ Z1.4 Table 2-A sampling
+  - Lot acceptance / rejection (Ac/Re) calculation
+- **Technologies**: JavaScript/TypeScript (ESM, zero deps), Python 3 stdlib
+- **Hosted**: https://sxdhit.github.io/aql-25-sampling-calculator/
+- **Guide**: https://chinasourcingadvisory.com/guides/aql-pre-shipment-inspection
+
 ### fmc-541-check (maximusrufus)
 
 **Description**: Screens US ocean detention & demurrage invoices against 46 CFR part 541 — the 20 required invoice elements (541.6), the 30-day issuance clock (541.7), NVOCC re-billing — with every rule quoted verbatim from the eCFR with retrieval dates; drafts 46 CFR 541.8 mitigation requests. Runs in the browser (nothing uploaded) or from the CLI; optional local OCR for scanned invoices. Not legal advice.
