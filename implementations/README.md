@@ -105,6 +105,17 @@ Curated collection of open-source implementations, GitHub repositories, and prac
 - **Technologies**: Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL/SQLite, Docker
 - **Demo**: https://karvon-demo.onrender.com (log in as `admin` / `admin`)
 
+### cross-border-tariff-rules-2026 (folkkey)
+
+**Description**: Machine-readable 2026–2027 cross-border customs & de minimis JSON rulesets with primary official government source links and verification dates (last checked 2026-12-30) covering US Section 321 suspension & FY2027 CBP MPF, EU €3/HS flat duty + enacted €2 Union Handling Fee (Regulation (EU) 2026/2108 & Delegated Regulation (EU) 2026/2152, effective 1 November 2026), UK £135 VAT/UKGT cliff, Canada CIRO/CUSMA, Australia LVIG, and Japan's 60% rule, plus zero-dependency Python 3 China+1 origin comparison and CSV pre-audit CLIs. Maintained by the author of DutyMeter, which uses these rulesets; the repository and Python scripts run locally with no DutyMeter account or API required. MIT-licensed; informational planning estimates only, not legal, tax, or customs advice.
+- **GitHub**: https://github.com/folkkey/cross-border-tariff-rules-2026
+- **Topics**:
+  - Cross-border customs tariffs & de minimis rules (US, EU27, UK, CA, AU, JP)
+  - China+1 supplier origin landed-cost comparison (CN, VN, IN, MX, KR, BD)
+  - E-commerce SKU catalog CSV compliance pre-audits
+- **Technologies**: JSON open datasets, Python 3 (stdlib only), CSV templates
+- **Docs**: https://folkkey.github.io/cross-border-tariff-rules-2026/
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
