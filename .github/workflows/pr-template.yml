@@ -1,0 +1,27 @@
+name: PR template
+
+# pull_request_target also runs for first-time contributors without waiting for approval.
+# That is safe only because this job has no permissions and never fetches or runs the pull
+# request's code. The description reaches the script as a file, never as part of a command.
+on:
+  pull_request_target:
+    types: [opened, edited, reopened, synchronize]
+
+permissions: {}
+
+concurrency:
+  group: pr-template-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  filled-in:
+    name: PR template is filled in
+    # The owner's own pull requests, including those from their coding agents, are exempt.
+    if: github.event.pull_request.author_association != 'OWNER'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Get the check from the default branch
+        run: git clone --quiet --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
+      - name: Check the description
+        run: python3 .github/scripts/check_pr_description.py

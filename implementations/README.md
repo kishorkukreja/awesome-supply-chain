@@ -63,6 +63,36 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Negotiation and quality-inspection templates
 - **Technologies**: Markdown guides, client-side JavaScript tools
 
+### ansi-x12-edi-sample-files (laozhang713)
+
+**Description**: Retail and supply chain ANSI X12 EDI sample files (850, 855, 856, 810, 820, 824, 846, 997) modeled on Walmart, Target, Amazon Vendor, Home Depot, Costco and Kroger trading partner requirements, with segment-by-segment annotations. Useful as test fixtures for EDI parsers and for learning purchase order, ship notice and invoice flows.
+- **GitHub**: https://github.com/laozhang713/ansi-x12-edi-sample-files
+- **Topics**:
+  - EDI purchase orders, ship notices and invoices
+  - Retailer compliance test data
+  - GS1-128 / SSCC-18 shipping labels
+- **Technologies**: ANSI X12 (plain text)
+- **Hosted**: https://ediparse.com/tools/edi-viewer-inspector (browser-based X12 viewer; files are parsed locally)
+### customs-exchange-rates (AllRates-Today)
+
+**Description**: Node.js/TypeScript client for the official exchange rates customs authorities set for customs valuation, looked up by clearance country and declaration date, so the customs value behind duty and import VAT uses the rate the authority fixed rather than a market rate. Data comes from the AllRatesToday API (API key required; past declaration dates need a paid plan).
+- **GitHub**: https://github.com/AllRates-Today/customs-exchange-rates
+- **Topics**:
+  - Customs valuation and landed cost
+  - Duty and import VAT currency conversion
+  - Customs rate tables by clearance country (66 countries, 53 authorities)
+- **Technologies**: TypeScript, Node.js
+### PlushSource (quickman924)
+
+**Description**: Open directory and MCP server for searching custom plush manufacturers by country, with MOQ, lead times, OEM/ODM options, and certifications
+- **GitHub**: https://github.com/quickman924/plushsource-mcp
+- **Topics**:
+  - Custom plush manufacturer directory
+  - MOQ, lead times, and certifications
+  - MCP search of a public factory list
+- **Technologies**: TypeScript, MCP (stdio), npm (`plushsource-mcp`)
+- **Hosted**: https://plushsource.com
+
 ### ldm-calculator (ultratechai)
 
 **Description**: Loading meter (LDM) calculator for road freight. Converts EUR, industrial or custom-size pallets into loading meters (length × width ÷ 2.4 m, divided by stack height), shows trailer, truck or container floor fill and checks total weight against the payload. Runs fully in the browser, nothing is uploaded. UI in English, Russian and Azerbaijani.
@@ -519,6 +549,33 @@ print(f'Total orders processed: {warehouse.orders_processed}')
   - Dimensional-weight, carton-fit, parcel/freight routing, and warehouse slotting benchmark pages
   - 1,000 exact-spec product records with 24 page types per SKU
 
+**VetWarehouses Public Facility Directory**:
+- **Website**: https://vetwarehouses.com/directory
+- **Methodology**: https://vetwarehouses.com/methodology
+- **Access**: Free to browse without an account (web directory, not an open-source repository)
+- **Focus**:
+  - 10,000+ U.S. warehouse, distribution and cold-storage facility profiles organized by state and city
+  - Public records compiled with source, retrieval date and geography (regulatory history, flood and wildfire context, NOAA climate normals, FEMA disaster declarations, road/rail/port/airport access)
+  - Missing data shown as unknown rather than as absent risk; useful for facility location, 3PL due diligence and network resilience research
+**EDGAR Supply Chain**:
+- **GitHub**: https://github.com/GerritPro/edgar-supply-chain
+- **Data**: https://github.com/GerritPro/edgar-supply-chain/tree/main/data
+- **Focus**:
+  - Major customers that 3,049 US-listed companies disclose in their latest 10-K, 20-F or 40-F (the ASC 280 10% customer rule), with the share of revenue and a link to the filing
+  - 1,767 customer and supplier concentration rows plus a 322-edge supplier-customer graph between listed companies (CSV and JSON, CC BY 4.0)
+  - MIT-licensed Python extractor that reads XBRL tags, tables and filing text from SEC EDGAR
+
+**US Trucking Carrier Census and Crashes by State (FMCSA aggregates)**:
+- **Dataset**: https://www.kaggle.com/datasets/buildtm/us-trucking-carrier-census-and-crashes-by-state
+- **Source**: FMCSA Motor Carrier Census (data.transportation.gov dataset az4n-8mr2) and FMCSA Crash File (dataset aayw-vxb3)
+- **Collected**: snapshot of 2026-12-19, monthly series January 2015 to November 2026
+- **License**: CC0 1.0 (the source files are US federal government works)
+- **Focus**:
+  - New USDOT numbers per month and state, by operation type (interstate, intrastate hazmat, intrastate non-hazmat) and fleet size band
+  - Census of about 4.45 million US-addressed carriers by state, status, operation type and fleet size
+  - Truck and bus crashes, fatalities, injuries and tow-aways per month and state
+  - Aggregates only: no carrier names, addresses, phone numbers or USDOT numbers; useful for carrier market sizing, capacity and safety research
+
 ### GitHub Project Collections
 
 **Awesome Lists**:
@@ -587,6 +644,12 @@ print(f'Total orders processed: {warehouse.orders_processed}')
 - Conference paper implementations
 - Journal article code
 - Thesis projects
+
+
+### Trade Compliance, Customs & Supplier Verification Tools
+
+- **[IncoDesk MCP Server & Local Trade Workstation](https://github.com/yinghang815-create/incodesk-mcp)** ([incodesk.com](https://incodesk.com/)) — Open-source MIT-licensed MCP server and local-first workstation for 18-digit China USCC supplier validation (GB 32100), 6-digit WCO HS code lookup, Incoterms 2020 DDP/CIF/FOB landed-cost modeling, and 195-market customs pre-clearance checks.
+- **[China USCC & Importer Kit](https://github.com/yinghang815-create/china-uscc-hs-importer-kit)** ([tools.chinabrandpath.com](https://tools.chinabrandpath.com/tools)) — Browser-local trade compliance utilities covering 5,613 WCO HS6 subheadings, ISO 2859-1 AQL inspection sampling, container LFD demurrage tracking, and B2B specification sheets with zero login.
 
 ## Learning Projects
 
