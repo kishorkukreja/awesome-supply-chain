@@ -16,6 +16,17 @@ Curated collection of open-source implementations, GitHub repositories, and prac
 
 ## General Supply Chain
 
+### china-manufacturing-knowledge-base (life908)
+
+**Description**: Open bilingual manufacturing supply-chain reference corpus (v0.1 draft, CC BY 4.0) aligned with China's national industry taxonomy GB/T 4754-2017 across 31 categories and 51 manufacturing sub-sectors (714 structured Markdown documents + JSONL export). Covers bilingual technical glossaries, BOM/process cost structures, export compliance standards (EU CBAM, UL/CE/RoHS, US Section 232), QC checkpoints, and buyer FAQs; unverified numeric estimates are explicitly withheld.
+- **GitHub**: https://github.com/life908/china-manufacturing-knowledge-base
+- **Topics**:
+  - Manufacturing supply chain & sourcing specifications
+  - Bilingual GB/T 4754-2017 sector taxonomy (51 sub-sectors)
+  - Export compliance & quality-control checklists
+- **Technologies**: Python, Markdown, JSONL, Schema.org
+- **Hosted**: https://zhizaofde.com/en/kb/
+
 ### fmc-541-check (maximusrufus)
 
 **Description**: Screens US ocean detention & demurrage invoices against 46 CFR part 541 — the 20 required invoice elements (541.6), the 30-day issuance clock (541.7), NVOCC re-billing — with every rule quoted verbatim from the eCFR with retrieval dates; drafts 46 CFR 541.8 mitigation requests. Runs in the browser (nothing uploaded) or from the CLI; optional local OCR for scanned invoices. Not legal advice.
