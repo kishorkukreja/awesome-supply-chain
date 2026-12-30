@@ -637,6 +637,7 @@ print(f'Total orders processed: {warehouse.orders_processed}')
 
 ### Trade Compliance, Customs & Supplier Verification Tools
 
+- **[China-EU Compliance Checklist](https://github.com/dloptimber-cmd/china-eu-compliance-checklist)** — MIT-licensed checklists for importers verifying Chinese suppliers and collecting data for EU GPSR (Regulation (EU) 2023/988) technical files and EU Battery Passport (Regulation (EU) 2023/1542); operational reference, not legal advice (last checked 2026-12-30).
 - **[IncoDesk MCP Server & Local Trade Workstation](https://github.com/yinghang815-create/incodesk-mcp)** ([incodesk.com](https://incodesk.com/)) — Open-source MIT-licensed MCP server and local-first workstation for 18-digit China USCC supplier validation (GB 32100), 6-digit WCO HS code lookup, Incoterms 2020 DDP/CIF/FOB landed-cost modeling, and 195-market customs pre-clearance checks.
 - **[China USCC & Importer Kit](https://github.com/yinghang815-create/china-uscc-hs-importer-kit)** ([tools.chinabrandpath.com](https://tools.chinabrandpath.com/tools)) — Browser-local trade compliance utilities covering 5,613 WCO HS6 subheadings, ISO 2859-1 AQL inspection sampling, container LFD demurrage tracking, and B2B specification sheets with zero login.
 
