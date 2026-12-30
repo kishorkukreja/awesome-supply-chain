@@ -16,6 +16,17 @@ Curated collection of open-source implementations, GitHub repositories, and prac
 
 ## General Supply Chain
 
+### Free Shipping Forms Reference & ShipFormKit (imaginechong-max)
+
+**Description**: Open CC0-1.0 reference checklists for international trade & customs documents (Commercial Invoice, Packing List, Bill of Lading, USMCA/CUSMA Annex 5-A criteria, Incoterms 2020) and U.S. box-truck compliance, paired with a 100% in-browser, no-login PDF/Excel form & calculator utility.
+- **GitHub**: https://github.com/imaginechong-max/free-shipping-forms-reference
+- **Web Utility**: https://shipformkit.com/
+- **Topics**:
+  - Export customs field checklists & rejection-prevention rules
+  - USMCA / CUSMA / T-MEC Annex 5-A & Criteria A-D guide
+  - Incoterms 2020 document & risk matrix
+  - U.S. commercial trucking compliance (MC/USDOT, BMC-91X, DVIR)
+
 ### fmc-541-check (maximusrufus)
 
 **Description**: Screens US ocean detention & demurrage invoices against 46 CFR part 541 — the 20 required invoice elements (541.6), the 30-day issuance clock (541.7), NVOCC re-billing — with every rule quoted verbatim from the eCFR with retrieval dates; drafts 46 CFR 541.8 mitigation requests. Runs in the browser (nothing uploaded) or from the CLI; optional local OCR for scanned invoices. Not legal advice.
