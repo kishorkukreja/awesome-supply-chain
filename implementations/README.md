@@ -103,6 +103,28 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Trailer and container utilisation
 - **Technologies**: HTML, vanilla JavaScript (single file, MIT)
 - **Hosted**: https://ultratechai.github.io/ldm-calculator/
+### Karvon (Khan-ipak)
+
+**Description**: Open-source terminal operating system for land freight terminals: dry ports, border truck terminals, TIR parks and cross-dock warehouses. Alpha (v0.6). Models a truck visit from gate-in to gate-out: yard slots, truck-to-truck transfer and warehouse operations, stock per cargo owner, customs clearance, weighbridge readings over RS-232/TCP and billing; a truck can't leave until its work is done, cleared and paid. CMR consignment notes and invoices as PDF, roles with an audit log, reports (throughput, dwell time, revenue), REST API. UI in English, Russian, Uzbek and Turkish. MIT.
+- **GitHub**: https://github.com/Khan-ipak/karvon
+- **Topics**:
+  - Truck terminal and dry port operations
+  - Yard management
+  - Cross-docking and warehouse stock
+  - Customs and weighbridge
+- **Technologies**: Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL/SQLite, Docker
+- **Demo**: https://karvon-demo.onrender.com (log in as `admin` / `admin`)
+
+### cross-border-tariff-rules-2026 (folkkey)
+
+**Description**: Machine-readable 2026–2027 cross-border customs & de minimis JSON rulesets with primary official government source links and verification dates (last checked 2026-12-30) covering US Section 321 suspension & FY2027 CBP MPF, EU €3/HS flat duty + enacted €2 Union Handling Fee (Regulation (EU) 2026/2108 & Delegated Regulation (EU) 2026/2152, effective 1 November 2026), UK £135 VAT/UKGT cliff, Canada CIRO/CUSMA, Australia LVIG, and Japan's 60% rule, plus zero-dependency Python 3 China+1 origin comparison and CSV pre-audit CLIs. Maintained by the author of DutyMeter, which uses these rulesets; the repository and Python scripts run locally with no DutyMeter account or API required. MIT-licensed; informational planning estimates only, not legal, tax, or customs advice.
+- **GitHub**: https://github.com/folkkey/cross-border-tariff-rules-2026
+- **Topics**:
+  - Cross-border customs tariffs & de minimis rules (US, EU27, UK, CA, AU, JP)
+  - China+1 supplier origin landed-cost comparison (CN, VN, IN, MX, KR, BD)
+  - E-commerce SKU catalog CSV compliance pre-audits
+- **Technologies**: JSON open datasets, Python 3 (stdlib only), CSV templates
+- **Docs**: https://folkkey.github.io/cross-border-tariff-rules-2026/
 
 ## Demand Forecasting
 
@@ -648,6 +670,7 @@ print(f'Total orders processed: {warehouse.orders_processed}')
 
 ### Trade Compliance, Customs & Supplier Verification Tools
 
+- **[China-EU Compliance Checklist](https://github.com/dloptimber-cmd/china-eu-compliance-checklist)** — MIT-licensed checklists for importers verifying Chinese suppliers and collecting data for EU GPSR (Regulation (EU) 2023/988) technical files and EU Battery Passport (Regulation (EU) 2023/1542); operational reference, not legal advice (last checked 2026-12-30).
 - **[IncoDesk MCP Server & Local Trade Workstation](https://github.com/yinghang815-create/incodesk-mcp)** ([incodesk.com](https://incodesk.com/)) — Open-source MIT-licensed MCP server and local-first workstation for 18-digit China USCC supplier validation (GB 32100), 6-digit WCO HS code lookup, Incoterms 2020 DDP/CIF/FOB landed-cost modeling, and 195-market customs pre-clearance checks.
 - **[China USCC & Importer Kit](https://github.com/yinghang815-create/china-uscc-hs-importer-kit)** ([tools.chinabrandpath.com](https://tools.chinabrandpath.com/tools)) — Browser-local trade compliance utilities covering 5,613 WCO HS6 subheadings, ISO 2859-1 AQL inspection sampling, container LFD demurrage tracking, and B2B specification sheets with zero login.
 
