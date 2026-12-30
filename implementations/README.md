@@ -16,6 +16,12 @@ Curated collection of open-source implementations, GitHub repositories, and prac
 
 ## General Supply Chain
 
+### cargolint (dnoe)
+
+**Description**: Zero-dependency Go library, CLI, GitHub Action, and MCP server for offline validation of IATA Cargo-IMP (`FWB`, `FHL`, `FSU`, `FFM`, `FFR`, `FFA`) and air-ops Type B (`MVT`, `LDM`, `UCM`) messages — checks 69-char teletype framing, AWB Modulo-7 check digits, ULD IDs, `int64` weight/charge reconciliation, and EU ICS2 / US ACAS readiness (HS-6, `OCI` tags, vague-goods screening), plus Mod-7-preserving PII redaction.
+- **GitHub**: https://github.com/dnoe/cargolint
+- **License**: MIT
+
 ### fmc-541-check (maximusrufus)
 
 **Description**: Screens US ocean detention & demurrage invoices against 46 CFR part 541 — the 20 required invoice elements (541.6), the 30-day issuance clock (541.7), NVOCC re-billing — with every rule quoted verbatim from the eCFR with retrieval dates; drafts 46 CFR 541.8 mitigation requests. Runs in the browser (nothing uploaded) or from the CLI; optional local OCR for scanned invoices. Not legal advice.
