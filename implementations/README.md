@@ -16,6 +16,18 @@ Curated collection of open-source implementations, GitHub repositories, and prac
 
 ## General Supply Chain
 
+### china-uscc-validator (sxdhit)
+
+**Description**: Zero-dependency GB 32100-2015 validator for China 18-character Unified Social Credit Codes (USCC / USCI) and China Customs Advance Manifest (`USCI+18-digit`) Bill of Lading strings, with Guangdong / Pearl River Delta administrative division lookup. Runs fully client-side (stores nothing) or via JS/TS and Python. Checksum validation confirms format only and does not replace official GSXT registry verification.
+- **GitHub**: https://github.com/sxdhit/china-uscc-validator
+- **Topics**:
+  - Supplier identity & business license format screening
+  - China Customs Advance Manifest (`USCI+`) validation
+  - GB 32100-2015 mod-31 checksum
+- **Technologies**: JavaScript/TypeScript (ESM, zero deps), Python 3 stdlib
+- **Hosted**: https://sxdhit.github.io/china-uscc-validator/
+- **Guide**: https://chinasourcingadvisory.com/guides/verify-business-license-uscc
+
 ### fmc-541-check (maximusrufus)
 
 **Description**: Screens US ocean detention & demurrage invoices against 46 CFR part 541 — the 20 required invoice elements (541.6), the 30-day issuance clock (541.7), NVOCC re-billing — with every rule quoted verbatim from the eCFR with retrieval dates; drafts 46 CFR 541.8 mitigation requests. Runs in the browser (nothing uploaded) or from the CLI; optional local OCR for scanned invoices. Not legal advice.
