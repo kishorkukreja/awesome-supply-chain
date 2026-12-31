@@ -408,6 +408,15 @@ def tsp_brute_force(distance_matrix):
 
 ## Warehouse Management
 
+### feedlatch (kinglongxxx)
+
+**Description**: Compares a physical count and a book snapshot by SKU and location. The local CSV tool separates absent rows, blank counts and explicit zeroes, and reports the source record numbers for a recount. MIT license.
+- **GitHub**: https://github.com/kinglongxxx/feedlatch/tree/main/stocktake
+- **Topics**:
+  - Physical inventory reconciliation
+  - Warehouse recounts
+- **Technologies**: TypeScript, Node.js
+
 ### Warehouse Layout Optimization
 
 **Topics**:
