@@ -126,6 +126,17 @@ Curated collection of open-source implementations, GitHub repositories, and prac
 - **Technologies**: JSON open datasets, Python 3 (stdlib only), CSV templates
 - **Docs**: https://folkkey.github.io/cross-border-tariff-rules-2026/
 
+### us-china-2026-hts-tariff-dataset (smartimberwolf-coder)
+
+**Description**: MIT-licensed CSV/JSON reference dataset of 60 U.S.-China e-commerce HTS lines and zero-dependency Node.js CLI modeling additive duty stacks across Column 1 MFN, 2018 Section 301 Lists (`9903.88.01–.04`, `9903.88.15`, List 4B `9903.88.16`), heading `9903.05.31` (+12.5%), U.S. Note 52 exemptions (`9903.05.86` / `9903.05.90`), and Section 232 Note 16 non-stacking (`9903.82.09` / `9903.82.10`). Programmatically audited against official [USITC HTSUS Rev 24](https://hts.usitc.gov/), [CBP CSMS](https://www.cbp.gov/trade/automated/cargo-systems-messaging-service), [CBP CROSS](https://rulings.cbp.gov/), [USTR Section 301](https://ustr.gov/issue-areas/enforcement/section-301-investigations), and [BIS Section 232](https://www.bis.gov/section-232-investigations) sources (last checked: 2026-12-30; verification methodology documented in README). Maintained by the author of SinoScout, which uses this dataset; the repository and Node.js CLI run locally with no account or API required. Informational planning reference only — not legal, tax, or customs advice.
+- **GitHub**: https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset
+- **Topics**:
+  - USITC HTSUS additive tariff stacking (60 e-commerce SKUs)
+  - Section 301 (`9903.88.xx`, `9903.05.31`) & U.S. Note 52 exemptions (`9903.05.86`, `9903.05.90`)
+  - Section 232 steel/aluminum derivative non-stacking (`9903.82.09`, `9903.82.10`)
+  - Landed-cost CLI & January 5, 2027 CBP Foreign IOR reference notes
+- **Technologies**: CSV, JSON, Node.js (zero dependencies)
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
