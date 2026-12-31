@@ -137,6 +137,16 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Landed-cost CLI & January 5, 2027 CBP Foreign IOR reference notes
 - **Technologies**: CSV, JSON, Node.js (zero dependencies)
 
+### factory-quote-auditor (dloptimber-cmd)
+
+**Description**: Offline Python CLI under the MIT license for checking Chinese supplier Excel/CSV quotes. Flags currency and unit mismatches, incorrect subtotals, and model codes missing from PDF test reports. Supports flat line-item tables only.
+- **GitHub**: https://github.com/dloptimber-cmd/factory-quote-auditor
+- **Topics**:
+  - Supplier quotation checks
+  - Purchasing and importing from China
+- **Technologies**: Python, openpyxl, pypdf
+- **Hosted**: https://zqdesk.trade/tools/factory-quote-auditor/
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
