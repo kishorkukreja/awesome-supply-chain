@@ -139,8 +139,31 @@ class HospitalitySpendAnalyzer:
             'category_spend': category_spend,
             'pareto_analysis': pareto,
             'price_variance': price_variance,
+            'unit_review': self.split_by_unit()[1],
             'total_spend': self.spend_data['amount'].sum()
         }
+
+    def split_by_unit(self):
+        """
+        Put quantities in one unit per item, so case prices are comparable
+
+        Returns (comparable, needs_review). Rows in 'each' pass through, and
+        cases are multiplied by units_per_case. Rows with an unknown unit or
+        pack count go to needs_review instead of being guessed. The original
+        quantity and unit columns are kept.
+        """
+
+        rows = self.spend_data[
+            self.spend_data['quantity'].notna() & (self.spend_data['quantity'] > 0)
+        ].copy()
+
+        pack_count = rows['units_per_case'].where(rows['units_per_case'] > 0)
+        factor = pack_count.where(rows['unit'] == 'case')
+        factor = factor.mask(rows['unit'] == 'each', 1)
+        rows['base_quantity'] = rows['quantity'] * factor
+
+        known = rows['base_quantity'].notna()
+        return rows[known].copy(), rows[~known].copy()
 
     def calculate_price_variance(self):
         """
@@ -149,22 +172,22 @@ class HospitalitySpendAnalyzer:
         Opportunities for standardization and negotiation
         """
 
-        # Calculate unit prices where applicable
-        items_with_prices = self.spend_data[
-            self.spend_data['quantity'].notna() & (self.spend_data['quantity'] > 0)
-        ].copy()
+        # Price per base unit, such as per bottle rather than per case
+        items_with_prices, _ = self.split_by_unit()
 
         items_with_prices['unit_price'] = (
-            items_with_prices['amount'] / items_with_prices['quantity']
+            items_with_prices['amount'] / items_with_prices['base_quantity']
         )
 
         # Variance by item
         variance_analysis = items_with_prices.groupby('item_description').agg({
-            'unit_price': ['mean', 'std', 'min', 'max', 'count']
+            'unit_price': ['mean', 'std', 'min', 'max', 'count'],
+            'base_quantity': 'sum'
         }).reset_index()
 
         variance_analysis.columns = ['item', 'avg_price', 'std_price',
-                                     'min_price', 'max_price', 'transactions']
+                                     'min_price', 'max_price', 'transactions',
+                                     'total_quantity']
 
         # Calculate coefficient of variation
         variance_analysis['cv'] = (
@@ -223,8 +246,8 @@ class HospitalitySpendAnalyzer:
         for _, item in price_variance.head(20).iterrows():
             if item['variance_pct'] > 30:
                 # Calculate savings from standardization to average price
-                # (Simplified - would need transaction volumes)
-                estimated_savings = item['avg_price'] * 0.15 * item['transactions']
+                # (Simplified - assumes 15% of spend at the average price)
+                estimated_savings = item['avg_price'] * 0.15 * item['total_quantity']
 
                 opportunities.append({
                     'category': 'Price Standardization',
@@ -238,23 +261,45 @@ class HospitalitySpendAnalyzer:
         return pd.DataFrame(opportunities)
 
 # Example usage
-# spend_data would be a DataFrame with columns:
+# spend_data is a DataFrame with columns:
 # ['transaction_id', 'date', 'category', 'supplier', 'item_description',
-#  'quantity', 'amount', 'location']
+#  'quantity', 'unit', 'units_per_case', 'amount', 'location']
+#
+# unit: 'each' for the item's common unit (bottle, kg), or 'case'
+# units_per_case: how many common units are in a case; blank if not known
+# amount: use one price basis throughout, for example net of tax
 
-spend_data = pd.DataFrame({
-    'transaction_id': range(1000),
+# Spend recorded without quantities: counted in totals, not in price variance
+general_spend = pd.DataFrame({
     'category': np.random.choice(['F&B-Proteins', 'F&B-Produce', 'Supplies',
                                  'Linens', 'Equipment'], 1000),
     'supplier': np.random.choice([f'Supplier_{i}' for i in range(50)], 1000),
     'amount': np.random.uniform(100, 5000, 1000)
 })
 
+# The same 250 ml juice in different case sizes. Per case, B looks cheaper
+# (34 vs 36). Per bottle, B costs more (2.125 vs 1.50).
+juice = pd.DataFrame({
+    'category': 'F&B-Beverage',
+    'supplier': ['Supplier_A'] * 5 + ['Supplier_B'] * 5 + ['Supplier_C'],
+    'location': ['Property A'] * 5 + ['Property B'] * 5 + ['Property C'],
+    'item_description': 'Juice 250 ml',
+    'quantity': 1,
+    'unit': 'case',
+    'units_per_case': [24] * 5 + [16] * 5 + [None],  # last pack count unknown
+    'amount': [36.0] * 5 + [34.0] * 5 + [35.0]
+})
+
+spend_data = pd.concat([general_spend, juice], ignore_index=True)
+spend_data['transaction_id'] = range(len(spend_data))
+
 analyzer = HospitalitySpendAnalyzer(spend_data)
 analysis = analyzer.perform_spend_analysis()
 opportunities = analyzer.identify_savings_opportunities()
 
 print(f"Total annual spend: ${analysis['total_spend']:,.0f}")
+print(f"\nPrice variance:\n{analysis['price_variance']}")
+print(f"\nRows to check, unit or pack count unknown: {len(analysis['unit_review'])}")
 print(f"\nTop opportunities:\n{opportunities.head()}")
 ```
 

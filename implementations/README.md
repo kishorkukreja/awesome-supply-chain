@@ -63,6 +63,16 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Negotiation and quality-inspection templates
 - **Technologies**: Markdown guides, client-side JavaScript tools
 
+### ansi-x12-edi-sample-files (laozhang713)
+
+**Description**: Retail and supply chain ANSI X12 EDI sample files (850, 855, 856, 810, 820, 824, 846, 997) modeled on Walmart, Target, Amazon Vendor, Home Depot, Costco and Kroger trading partner requirements, with segment-by-segment annotations. Useful as test fixtures for EDI parsers and for learning purchase order, ship notice and invoice flows.
+- **GitHub**: https://github.com/laozhang713/ansi-x12-edi-sample-files
+- **Topics**:
+  - EDI purchase orders, ship notices and invoices
+  - Retailer compliance test data
+  - GS1-128 / SSCC-18 shipping labels
+- **Technologies**: ANSI X12 (plain text)
+- **Hosted**: https://ediparse.com/tools/edi-viewer-inspector (browser-based X12 viewer; files are parsed locally)
 ### customs-exchange-rates (AllRates-Today)
 
 **Description**: Node.js/TypeScript client for the official exchange rates customs authorities set for customs valuation, looked up by clearance country and declaration date, so the customs value behind duty and import VAT uses the rate the authority fixed rather than a market rate. Data comes from the AllRatesToday API (API key required; past declaration dates need a paid plan).
@@ -82,6 +92,50 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - MCP search of a public factory list
 - **Technologies**: TypeScript, MCP (stdio), npm (`plushsource-mcp`)
 - **Hosted**: https://plushsource.com
+
+### ldm-calculator (ultratechai)
+
+**Description**: Loading meter (LDM) calculator for road freight. Converts EUR, industrial or custom-size pallets into loading meters (length × width ÷ 2.4 m, divided by stack height), shows trailer, truck or container floor fill and checks total weight against the payload. Runs fully in the browser, nothing is uploaded. UI in English, Russian and Azerbaijani.
+- **GitHub**: https://github.com/ultratechai/ldm-calculator
+- **Topics**:
+  - Road freight / FTL & LTL load planning
+  - Pallet loading meters (LDM)
+  - Trailer and container utilisation
+- **Technologies**: HTML, vanilla JavaScript (single file, MIT)
+- **Hosted**: https://ultratechai.github.io/ldm-calculator/
+### Karvon (Khan-ipak)
+
+**Description**: Open-source terminal operating system for land freight terminals: dry ports, border truck terminals, TIR parks and cross-dock warehouses. Alpha (v0.6). Models a truck visit from gate-in to gate-out: yard slots, truck-to-truck transfer and warehouse operations, stock per cargo owner, customs clearance, weighbridge readings over RS-232/TCP and billing; a truck can't leave until its work is done, cleared and paid. CMR consignment notes and invoices as PDF, roles with an audit log, reports (throughput, dwell time, revenue), REST API. UI in English, Russian, Uzbek and Turkish. MIT.
+- **GitHub**: https://github.com/Khan-ipak/karvon
+- **Topics**:
+  - Truck terminal and dry port operations
+  - Yard management
+  - Cross-docking and warehouse stock
+  - Customs and weighbridge
+- **Technologies**: Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL/SQLite, Docker
+- **Demo**: https://karvon-demo.onrender.com (log in as `admin` / `admin`)
+
+### cross-border-tariff-rules-2026 (folkkey)
+
+**Description**: Machine-readable 2026–2027 cross-border customs & de minimis JSON rulesets with primary official government source links and verification dates (last checked 2026-12-30) covering US Section 321 suspension & FY2027 CBP MPF, EU €3/HS flat duty + enacted €2 Union Handling Fee (Regulation (EU) 2026/2108 & Delegated Regulation (EU) 2026/2152, effective 1 November 2026), UK £135 VAT/UKGT cliff, Canada CIRO/CUSMA, Australia LVIG, and Japan's 60% rule, plus zero-dependency Python 3 China+1 origin comparison and CSV pre-audit CLIs. Maintained by the author of DutyMeter, which uses these rulesets; the repository and Python scripts run locally with no DutyMeter account or API required. MIT-licensed; informational planning estimates only, not legal, tax, or customs advice.
+- **GitHub**: https://github.com/folkkey/cross-border-tariff-rules-2026
+- **Topics**:
+  - Cross-border customs tariffs & de minimis rules (US, EU27, UK, CA, AU, JP)
+  - China+1 supplier origin landed-cost comparison (CN, VN, IN, MX, KR, BD)
+  - E-commerce SKU catalog CSV compliance pre-audits
+- **Technologies**: JSON open datasets, Python 3 (stdlib only), CSV templates
+- **Docs**: https://folkkey.github.io/cross-border-tariff-rules-2026/
+
+### us-china-2026-hts-tariff-dataset (smartimberwolf-coder)
+
+**Description**: MIT-licensed CSV/JSON reference dataset of 60 U.S.-China e-commerce HTS lines and zero-dependency Node.js CLI modeling additive duty stacks across Column 1 MFN, 2018 Section 301 Lists (`9903.88.01–.04`, `9903.88.15`, List 4B `9903.88.16`), heading `9903.05.31` (+12.5%), U.S. Note 52 exemptions (`9903.05.86` / `9903.05.90`), and Section 232 Note 16 non-stacking (`9903.82.09` / `9903.82.10`). Programmatically audited against official [USITC HTSUS Rev 24](https://hts.usitc.gov/), [CBP CSMS](https://www.cbp.gov/trade/automated/cargo-systems-messaging-service), [CBP CROSS](https://rulings.cbp.gov/), [USTR Section 301](https://ustr.gov/issue-areas/enforcement/section-301-investigations), and [BIS Section 232](https://www.bis.gov/section-232-investigations) sources (last checked: 2026-12-30; verification methodology documented in README). Maintained by the author of SinoScout, which uses this dataset; the repository and Node.js CLI run locally with no account or API required. Informational planning reference only — not legal, tax, or customs advice.
+- **GitHub**: https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset
+- **Topics**:
+  - USITC HTSUS additive tariff stacking (60 e-commerce SKUs)
+  - Section 301 (`9903.88.xx`, `9903.05.31`) & U.S. Note 52 exemptions (`9903.05.86`, `9903.05.90`)
+  - Section 232 steel/aluminum derivative non-stacking (`9903.82.09`, `9903.82.10`)
+  - Landed-cost CLI & January 5, 2027 CBP Foreign IOR reference notes
+- **Technologies**: CSV, JSON, Node.js (zero dependencies)
 
 ## Demand Forecasting
 
@@ -536,7 +590,6 @@ print(f'Total orders processed: {warehouse.orders_processed}')
   - 10,000+ U.S. warehouse, distribution and cold-storage facility profiles organized by state and city
   - Public records compiled with source, retrieval date and geography (regulatory history, flood and wildfire context, NOAA climate normals, FEMA disaster declarations, road/rail/port/airport access)
   - Missing data shown as unknown rather than as absent risk; useful for facility location, 3PL due diligence and network resilience research
-
 **EDGAR Supply Chain**:
 - **GitHub**: https://github.com/GerritPro/edgar-supply-chain
 - **Data**: https://github.com/GerritPro/edgar-supply-chain/tree/main/data
@@ -545,11 +598,24 @@ print(f'Total orders processed: {warehouse.orders_processed}')
   - 1,767 customer and supplier concentration rows plus a 322-edge supplier-customer graph between listed companies (CSV and JSON, CC BY 4.0)
   - MIT-licensed Python extractor that reads XBRL tags, tables and filing text from SEC EDGAR
 
-**2026 North America IFTA Fuel Tax Rates & 5-State Weight-Distance Dataset**:
-- **GitHub**: https://github.com/WooodHead/us-ifta-fuel-tax-rates-58-jurisdictions-2026-dataset
-- **Interactive Reference**: https://fleettax.windseed.app/
+**US Trucking Carrier Census and Crashes by State (FMCSA aggregates)**:
+- **Dataset**: https://www.kaggle.com/datasets/buildtm/us-trucking-carrier-census-and-crashes-by-state
+- **Source**: FMCSA Motor Carrier Census (data.transportation.gov dataset az4n-8mr2) and FMCSA Crash File (dataset aayw-vxb3)
+- **Collected**: snapshot of 2026-12-19, monthly series January 2015 to November 2026
+- **License**: CC0 1.0 (the source files are US federal government works)
 - **Focus**:
-  - 2026 IFTA diesel, gasoline, CNG, and LNG tax rates across all 58 North American member jurisdictions (48 contiguous U.S. states + 10 Canadian provinces), including IN, VA, and KY surcharges
+  - New USDOT numbers per month and state, by operation type (interstate, intrastate hazmat, intrastate non-hazmat) and fleet size band
+  - Census of about 4.45 million US-addressed carriers by state, status, operation type and fleet size
+  - Truck and bus crashes, fatalities, injuries and tow-aways per month and state
+  - Aggregates only: no carrier names, addresses, phone numbers or USDOT numbers; useful for carrier market sizing, capacity and safety research
+
+**4Q2026 North America IFTA Fuel Tax Rates & 5-State Weight-Distance Dataset**:
+- **GitHub**: https://github.com/WooodHead/us-ifta-fuel-tax-rates-58-jurisdictions-2026-dataset
+- **Source**: [IFTA, Inc. Tax Rate Matrix (4Q2026)](https://www.iftach.org/taxmatrix4/), last checked 2027-01-01
+- **License**: MIT
+- **Disclosure**: Maintained by the author of [FleetTax Desk](https://fleettax.windseed.app/) (optional paid plan; all repository datasets and CLI tools are free)
+- **Focus**:
+  - Official `4Q2026` (Oct 1 – Dec 31, 2026) IFTA diesel, gasoline, CNG, and LNG rates across all 58 North American member jurisdictions (48 contiguous U.S. states + 10 Canadian provinces), KY and VA diesel/gasoline surcharges (IN surcharge applies to propane only in 4Q2026), and mid-quarter split-rate notes for IN, NL, and OH
   - Complete 29-bracket GVW rate schedules for the 5 separate U.S. weight-distance highway tax states outside IFTA (OR, NY HUT, KY KYU, NM WDT, CT HUT)
   - MIT-licensed CSV/JSON datasets and a zero-dependency Python 3 CLI for quarterly IFTA return calculations, combined per-1,000-mile highway tax benchmarking, and interstate pre-tax diesel arbitrage
 
@@ -621,6 +687,13 @@ print(f'Total orders processed: {warehouse.orders_processed}')
 - Conference paper implementations
 - Journal article code
 - Thesis projects
+
+
+### Trade Compliance, Customs & Supplier Verification Tools
+
+- **[China-EU Compliance Checklist](https://github.com/dloptimber-cmd/china-eu-compliance-checklist)** — MIT-licensed checklists for importers verifying Chinese suppliers and collecting data for EU GPSR (Regulation (EU) 2023/988) technical files and EU Battery Passport (Regulation (EU) 2023/1542); operational reference, not legal advice (last checked 2026-12-30).
+- **[IncoDesk MCP Server & Local Trade Workstation](https://github.com/yinghang815-create/incodesk-mcp)** ([incodesk.com](https://incodesk.com/)) — Open-source MIT-licensed MCP server and local-first workstation for 18-digit China USCC supplier validation (GB 32100), 6-digit WCO HS code lookup, Incoterms 2020 DDP/CIF/FOB landed-cost modeling, and 195-market customs pre-clearance checks.
+- **[China USCC & Importer Kit](https://github.com/yinghang815-create/china-uscc-hs-importer-kit)** ([tools.chinabrandpath.com](https://tools.chinabrandpath.com/tools)) — Browser-local trade compliance utilities covering 5,613 WCO HS6 subheadings, ISO 2859-1 AQL inspection sampling, container LFD demurrage tracking, and B2B specification sheets with zero login.
 
 ## Learning Projects
 
