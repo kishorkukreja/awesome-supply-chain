@@ -616,7 +616,7 @@ print(f'Total orders processed: {warehouse.orders_processed}')
 - **Disclosure**: Maintained by the author of [FleetTax Desk](https://fleettax.windseed.app/) (optional paid plan; all repository datasets and CLI tools are free)
 - **Focus**:
   - Official `4Q2026` (Oct 1 – Dec 31, 2026) IFTA diesel, gasoline, CNG, and LNG rates across all 58 North American member jurisdictions (48 contiguous U.S. states + 10 Canadian provinces), KY and VA diesel/gasoline surcharges (IN surcharge applies to propane only in 4Q2026), and mid-quarter split-rate notes for IN, NL, and OH
-  - Complete 29-bracket GVW rate schedules for the 5 separate U.S. weight-distance highway tax states outside IFTA (OR, NY HUT, KY KYU, NM WDT, CT HUT)
+  - Complete 114-bracket official statutory GVW rate schedules for the 5 separate U.S. weight-distance states (2,000-lb steps for OR, NY, NM, and CT; flat 60,000+ lb rate for KY), all verified 2027-01-01: [OR Table A](https://www.oregon.gov/odot/Forms/Motcarr/9928-2024.pdf) (eff. 2024-01-01), [NY HUT MT-903-I Table 1](https://www.tax.ny.gov/pdf/current_forms/motor/mt903i.pdf) (eff. 2022-01-01), [KY KYU](https://drive.ky.gov/Motor-Carriers/Pages/KYU.aspx) (`KRS 138.660`, eff. 1988-07-01), [NM WDT](https://realfile.tax.newmexico.gov/Weight%20Distance%20Tax%20Act%20Amended%20August%202026.pdf) (`NMSA 7-15A-6` / Laws 2026 Ch. 4 SB 2, eff. 2026-07-01), and [CT HUF](https://portal.ct.gov/drs/businesses/highway-use-fee/huf) (`CGS 12-493a`, eff. 2023-01-01)
   - MIT-licensed CSV/JSON datasets and a zero-dependency Python 3 CLI for quarterly IFTA return calculations, combined per-1,000-mile highway tax benchmarking, and interstate pre-tax diesel arbitrage
 
 ### GitHub Project Collections
