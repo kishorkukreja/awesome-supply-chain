@@ -102,7 +102,8 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Kit availability, shift capacity and flow unit conversions
   - Line-level approval changes
 - **Technologies**: Python 3.10+, unittest, decimal
-- **Hosted**: [Supplier test sheets and expected results](https://www.lumordia.com/industries/#acceptance-tests)
+- **License**: MIT
+- **Affiliation**: Submitted by the LUMORDIA team, which maintains these checks.
 
 ## Demand Forecasting
 
