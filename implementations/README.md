@@ -137,6 +137,18 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Landed-cost CLI & January 5, 2027 CBP Foreign IOR reference notes
 - **Technologies**: CSV, JSON, Node.js (zero dependencies)
 
+### RFQ acceptance checks (ogt-redknie)
+
+**Description**: Six offline checks for testing purchasing and manufacturing software with fictional orders.
+- **GitHub**: https://github.com/ogt-redknie/rfq-acceptance-checks
+- **Topics**:
+  - Minimum order quantities, carton rounding and reel costs
+  - Kit availability, shift capacity and flow unit conversions
+  - Line-level approval changes
+- **Technologies**: Python 3.10+, unittest, decimal
+- **License**: MIT
+- **Affiliation**: Submitted by the LUMORDIA team, which maintains these checks.
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
