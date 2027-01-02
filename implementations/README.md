@@ -137,6 +137,17 @@ Curated collection of open-source implementations, GitHub repositories, and prac
   - Landed-cost CLI & January 5, 2027 CBP Foreign IOR reference notes
 - **Technologies**: CSV, JSON, Node.js (zero dependencies)
 
+### promisedate-po-ack-mcp (conorreid)
+
+**Description**: Purchase order acknowledgment deadlines from 20 companies' own published supplier manuals, supplier instructions and purchase order terms — 24 hours, 48 hours, two business days, ten days. Each rule is one quoted sentence with a link to the source document and the day it was read, and a script re-opens every source and looks for the quote in it. Ships the 20 rules as a free CSV and JSON dataset (`data/`), three runnable stdlib Python examples, an importable n8n workflow, and a hosted read-only MCP server (streamable HTTP, no key) with three tools: when a supplier's acknowledgment was due for a PO sent on a date, the list of rules, and a batch of orders timed and returned in the order the clocks closed. Business days are Monday to Friday, no holiday calendar. Not legal advice.
+- **GitHub**: https://github.com/conorreid/promisedate-po-ack-mcp
+- **Topics**:
+  - Purchase order acknowledgment deadlines and follow-up timing
+  - Supplier manual and PO terms as a machine-readable dataset
+  - Batch timing of open orders against published clocks
+- **Technologies**: Python 3 (stdlib only), JSON, CSV, n8n, MCP (streamable HTTP)
+- **Docs**: https://promisedate.feraldaemon.com/po-acknowledgment-rules
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
