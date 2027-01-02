@@ -149,6 +149,17 @@ Curated collection of open-source implementations, GitHub repositories, and prac
 - **License**: MIT
 - **Affiliation**: Submitted by the LUMORDIA team, which maintains these checks.
 
+### hospitality-lighting-spec-skill (shijie617)
+
+**Description**: The offline `boq-cbm` command estimates packed volume and gross weight for a batch of identical light fixtures. It starts with bare fixture dimensions and adds a padded crate and skid allowance for each unit. Check the estimates against the packer's final measurements.
+- **GitHub**: https://github.com/shijie617/hospitality-lighting-spec-skill
+- **Topics**:
+  - Hotel lighting procurement and export packing
+  - Crate volume and gross weight by order line
+- **Technologies**: Python 3.9+, standard library, JSON
+- **License**: MIT (calculator)
+- **Affiliation**: Submitted by the maintainer for Xiangpai Lighting.
+
 ## Demand Forecasting
 
 ### Time Series Forecasting Examples
